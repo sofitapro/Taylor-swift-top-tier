@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Taylor Swift Tier List</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins', sans-serif;
+    }
+
+    body{
+      min-height:100vh;
+      background: linear-gradient(135deg, #ffd6ec, #ffc2d1, #fbcfe8);
+      padding:40px;
+      color:#fff;
+    }
+
+    h1{
+      text-align:center;
+      font-size:4rem;
+      margin-bottom:10px;
+      color:white;
+      text-shadow:0 0 15px rgba(255,255,255,0.5);
+    }
+
+    .subtitle{
+      text-align:center;
+      margin-bottom:40px;
+      font-size:1.1rem;
+      color:#fff5f8;
+    }
+
+    .container{
+      max-width:1200px;
+      margin:auto;
+      display:flex;
+      flex-direction:column;
+      gap:22px;
+    }
+
+    .tier{
+      display:flex;
+      border-radius:25px;
+      overflow:hidden;
+      box-shadow:0 10px 25px rgba(255, 105, 180, 0.25);
+      backdrop-filter: blur(8px);
+    }
+
+    .tier-name{
+      width:130px;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-size:2.2rem;
+      font-weight:700;
+      color:white;
+      letter-spacing:2px;
+    }
+
+    .songs{
+      flex:1;
+      background:rgba(255,255,255,0.2);
+      padding:20px;
+      display:flex;
+      flex-wrap:wrap;
+      gap:15px;
+    }
+
+    .song{
+      background:rgba(255,255,255,0.35);
+      border:2px solid rgba(255,255,255,0.25);
+      padding:14px 18px;
+      border-radius:18px;
+      color:white;
+      font-weight:600;
+      transition:0.3s;
+      cursor:pointer;
+      box-shadow:0 5px 12px rgba(255,255,255,0.1);
+    }
+
+    .song:hover{
+      transform:translateY(-5px) scale(1.05);
+      background:rgba(255,255,255,0.5);
+    }
+
+    .S{
+      background:linear-gradient(135deg,#ff4fa3,#ff85c0);
+    }
+
+    .A{
+      background:linear-gradient(135deg,#ff7eb3,#ffb3d9);
+    }
+
+    .B{
+      background:linear-gradient(135deg,#c084fc,#e9d5ff);
+    }
+
+    .C{
+      background:linear-gradient(135deg,#93c5fd,#dbeafe);
+    }
+
+    .D{
+      background:linear-gradient(135deg,#a7f3d0,#d1fae5);
+    }
+
+    footer{
+      text-align:center;
+      margin-top:40px;
+      color:#fff;
+      opacity:0.8;
+      font-size:0.95rem;
+    }
+
+    @media(max-width:700px){
+
+      h1{
+        font-size:2.5rem;
+      }
+
+      .tier{
+        flex-direction:column;
+      }
+
+      .tier-name{
+        width:100%;
+        padding:15px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <h1>💖 Taylor Swift Top Tier 💖</h1>
+  <div class="subtitle">
+    Una tier list ultra girly para las swifties ✨
+  </div>
+
+  <div class="container">
+
+    <div class="tier">
+      <div class="tier-name S">S</div>
+
+      <div class="songs">
+        <div class="song">Cruel Summer</div>
+        <div class="song">Style</div>
+        <div class="song">Enchanted</div>
+        <div class="song">Blank Space</div>
+        <div class="song">August</div>
+      </div>
+    </div>
+
+    <div class="tier">
+      <div class="tier-name A">A</div>
+
+      <div class="songs">
+        <div class="song">Lover</div>
+        <div class="song">Wildest Dreams</div>
+        <div class="song">You Belong With Me</div>
+        <div class="song">Cardigan</div>
+      </div>
+    </div>
+
+    <div class="tier">
+      <div class="tier-name B">B</div>
+
+      <div class="songs">
+        <div class="song">Bejeweled</div>
+        <div class="song">Lavender Haze</div>
+        <div class="song">Fearless</div>
+      </div>
+    </div>
+
+    <div class="tier">
+      <div class="tier-name C">C</div>
+
+      <div class="songs">
+        <div class="song">Shake It Off</div>
+        <div class="song">ME!</div>
+      </div>
+    </div>
+
+    <div class="tier">
+      <div class="tier-name D">D</div>
+
+      <div class="songs">
+        <div class="song">Bad Blood</div>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    Made with glitter, drama & Taylor energy 💅✨
+  </footer>
+
+</body>
+</html>
